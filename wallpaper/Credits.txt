@@ -1,0 +1,41 @@
+Solar System HD
+
+Click the Sun or a planet to open its close-up. Drag the sky to tilt and turn the
+system, or drag a planet in close-up to spin it. Use the wheel or the minus and
+plus controls to zoom. Click empty space to return. Move to the bottom center
+for controls. The calendar switches to today's approximate planetary directions.
+Use Customize in Lively to set the starting view, motion, details and frame rate.
+
+Visual model
+
+The animated view uses staged starting positions and compressed orbital periods.
+The Today view uses approximate heliocentric ecliptic longitudes from NASA/JPL
+Table 1 (1800–2050), with the Earth–Moon barycenter standing in for Earth.
+It uses the device clock, with a circular display track for each planet. Both
+views exaggerate sizes and compress distances. Spins, light, rings, the asteroid
+belt and the Moon's position are artistic. The physical figures refer to the
+actual objects. Planet diameters are equatorial. One year is an orbital period.
+
+Map credits
+
+Solar System Scope / INOVE, Solar Textures
+https://www.solarsystemscope.com/textures/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Includes the 2K Sun, Mercury, Venus atmosphere, Earth day, Earth night,
+Earth clouds, Moon, Mars, Jupiter, Saturn, Saturn ring alpha, Uranus and
+Neptune maps and the 8K Stars + Milky Way map. These textures are embedded
+locally in textures.js. The renderer adjusts color, light and orientation,
+combines Earth layers and adds stars, shadows and atmospheric effects.
+
+Astronomy references
+
+NASA/JPL Solar System Dynamics, Approximate Positions of the Planets
+https://ssd.jpl.nasa.gov/planets/approx_pos.html
+NASA/JPL Solar System Dynamics, Planetary Physical Parameters
+https://ssd.jpl.nasa.gov/planets/phys_par.html
+NASA Planetary Fact Sheet
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/
+NASA Sun Facts
+https://science.nasa.gov/sun/facts/

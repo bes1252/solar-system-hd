@@ -1,0 +1,14 @@
+{
+  "AppVersion": "2.2.1.0",
+  "Title": "Solar System HD",
+  "Thumbnail": "thumbnail.jpg",
+  "Preview": null,
+  "Desc": "Click the Sun or a planet to explore. Drag to rotate and scroll to zoom. Move to the bottom center for playback, labels, orbits and today's approximate positions. Scale and motion are stylized.",
+  "Author": "Codex",
+  "License": "Maps by Solar System Scope (CC BY 4.0). See Credits.txt.",
+  "Contact": "https://www.solarsystemscope.com/textures/",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "--pause-event true",
+  "IsAbsolutePath": false
+}

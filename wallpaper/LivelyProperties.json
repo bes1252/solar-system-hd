@@ -1,0 +1,66 @@
+{
+  "startView": {
+    "type": "dropdown",
+    "text": "Opening view",
+    "value": 0,
+    "items": [
+      "Solar System",
+      "Sun",
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ]
+  },
+  "positionMode": {
+    "type": "dropdown",
+    "text": "Planet positions",
+    "value": 0,
+    "items": [
+      "Animated orbits",
+      "Today (approximate)"
+    ]
+  },
+  "motionRate": {
+    "type": "dropdown",
+    "text": "Animation speed",
+    "value": 2,
+    "items": [
+      "0.25×",
+      "0.5×",
+      "1×",
+      "2×",
+      "4×"
+    ]
+  },
+  "showNames": {
+    "type": "checkbox",
+    "text": "Names and planet details",
+    "value": true
+  },
+  "showOrbits": {
+    "type": "checkbox",
+    "text": "Orbit lines",
+    "value": true
+  },
+  "showBelt": {
+    "type": "checkbox",
+    "text": "Asteroid belt",
+    "value": true
+  },
+  "frameLimit": {
+    "type": "dropdown",
+    "text": "Frame rate limit",
+    "value": 2,
+    "items": [
+      "15 FPS",
+      "24 FPS",
+      "30 FPS",
+      "60 FPS"
+    ]
+  }
+}
